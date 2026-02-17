@@ -1,0 +1,29 @@
+commit f6bd379df188d474fcd41d994320729c15843afa
+Author: Sathvik Alla <sa3242@njit.edu>
+Date:   Mon Feb 16 19:16:33 2026 -0500
+
+    Revert "Update hostname and add temp_notes file"
+    
+    This reverts commit ed8a96a83a4494596278012105f78ecae1529c9b.
+
+commit ed8a96a83a4494596278012105f78ecae1529c9b
+Author: Sathvik Alla <sa3242@njit.edu>
+Date:   Mon Feb 16 19:12:13 2026 -0500
+
+    Update hostname and add temp_notes file
+
+commit 91c6a7668ccfc28c9a62643350193420a64cece9
+Author: Sathvik Alla <sa3242@njit.edu>
+Date:   Mon Feb 16 18:32:45 2026 -0500
+
+    Modified os-release on experimental branch
+    
+    Added a comment to the os-release file to test branching and commit functionality.
+
+commit 403bd6c783e83e4b5fc369da0a590d9b6c3afc2d
+Author: Sathvik Alla <sa3242@njit.edu>
+Date:   Mon Feb 16 18:20:06 2026 -0500
+
+    Initial commit
+    
+    Initial Starting Point of the repo.
